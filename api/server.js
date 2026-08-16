@@ -165,3 +165,5 @@ Nomarkan Enterprises
         }
     }
 );
+
+module.exports = app;
