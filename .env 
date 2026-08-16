@@ -1,0 +1,8 @@
+
+
+EMAIL_USER=website@nomarkan.com
+EMAIL_PASSWORD=your_app_password
+
+PROCUREMENT_EMAIL=procurement@nomarkan.com
+SALES_EMAIL=sales@nomarkan.com
+MANAGER_EMAIL=manager@nomarkan.com
